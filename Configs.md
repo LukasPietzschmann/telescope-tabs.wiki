@@ -17,3 +17,16 @@ require("telescope-tabs").setup({
 })
 ```
 ---
+If you're using [tabby.nvim](https://github.com/nanozuki/tabby.nvim), this config might come in handy. With it installed, telescope-tabs will display the same name that tabby does.
+Thanks to [@IceS2](https://github.com/IceS2) ([#14](https://github.com/LukasPietzschmann/telescope-tabs/issues/14))
+```lua
+require("telescope-tabs").setup {
+    entry_formatter = function(tab_id, buffer_ids, file_names, file_paths, is_current)
+        local tab_name = require("tabby.feature.tab_name").get(tab_id)
+        return string.format("%d: %s%s", tab_id, tab_name, is_current and " <" or "")
+    end,
+    entry_ordinal = function(tab_id, buffer_ids, file_names, file_paths, is_current)
+       return require("tabby.feature.tab_name").get(tab_id)
+    end
+}
+```
