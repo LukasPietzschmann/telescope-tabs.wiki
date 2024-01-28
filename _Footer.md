@@ -1,4 +1,5 @@
-## Integration of telescope-tabs and tabline.nvim
+Integration of telescope-tabs and tabline.nvim
+
 This configuration enables the integration of telescope-tabs with [tabline.nvim](https://github.com/kdheepak/tabline.nvim) in Neovim, providing a powerful and user-friendly tab management experience. The primary feature of this setup is the ability to list all tabs, where the currently active tab is indicated by a "<" symbol, and the active windows within each tab are marked with a "#" symbol.
 
 Configuration Code
